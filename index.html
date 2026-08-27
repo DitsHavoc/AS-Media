@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="OCR AS Level Media Studies H009 learning and revision hub.">
+  <meta name="theme-color" content="#0a0d16">
+  <title>OCR AS Media Studies Hub — H009</title>
+  <link rel="stylesheet" href="styles.css?v=1.1.0">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/home" aria-label="OCR AS Media Studies Hub home">
+        <span class="brand-mark">M</span>
+        <span><strong>AS Media</strong><small>OCR H009</small></span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="#/home" data-route="home">⌂ <span>Dashboard</span></a>
+        <div class="nav-heading">Learn</div>
+        <a href="#/course" data-route="course">▦ <span>Course Map</span></a>
+        <a href="#/framework" data-route="framework">◇ <span>Theoretical Framework</span></a>
+        <a href="#/products" data-route="products">◫ <span>Set Products</span></a>
+        <a href="#/media" data-route="media">▶ <span>Media Lab</span></a>
+        <a href="#/theory" data-route="theory">◎ <span>Theory Library</span></a>
+        <div class="nav-heading">Assessment</div>
+        <a href="#/exam" data-route="exam">✎ <span>Exam Skills</span></a>
+        <a href="#/revision" data-route="revision">↻ <span>Revision</span></a>
+        <a href="#/nea" data-route="nea">◆ <span>Creating Media NEA</span></a>
+        <a href="#/papers" data-route="papers">▤ <span>Past Papers</span></a>
+        <div class="nav-heading">Reference</div>
+        <a href="#/glossary" data-route="glossary">? <span>Glossary</span></a>
+        <a href="#/sources" data-route="sources">✓ <span>Specification Lock</span></a>
+      </nav>
+      <div class="side-progress">
+        <div><span>MY PROGRESS</span><strong id="sideProgressText">0%</strong></div>
+        <div class="progress"><span id="sideProgressBar"></span></div>
+        <small>Saved on this device</small>
+      </div>
+    </aside>
+
+    <div class="main-shell">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+        <div class="top-title"><strong>OCR AS Level Media Studies</strong><small>H009 • Final assessment June 2027</small></div>
+        <div class="top-actions">
+          <label class="search-wrap"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search H009…" autocomplete="off"></label>
+          <button class="pill-btn" id="confidenceBtn" title="View confidence summary">Confidence</button>
+        </div>
+      </header>
+      <main id="app" tabindex="-1"></main>
+      <footer>
+        <span>Independent teaching resource • OCR AS Level Media Studies H009</span>
+        <span class="version">v1.1.0 • Media Learning Pass</span>
+      </footer>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js?v=1.1.0"></script>
+</body>
+</html>
